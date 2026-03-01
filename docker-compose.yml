@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   app:
     build:
@@ -26,7 +24,7 @@ services:
     working_dir: /var/www
     volumes:
       - ./src:/var/www
-    entrypoint: ["php", "artisan", "queue:work", "--tries=3"]
+    entrypoint: ["worker-entrypoint.sh"]
     depends_on:
       - db
       - app
