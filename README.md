@@ -101,3 +101,22 @@ Kolekcja Postmana z gotowymi requestami: [`postman_collection.json`](postman_col
 - **phone_number** — wymagany, format `+48123456789`, unikalny globalnie
 - **emails** — wymagana tablica (min. 1), każdy email unikalny w ramach użytkownika
 - **PATCH** — partial update (wszystkie pola opcjonalne z `sometimes`)
+
+## Treść zadania:
+Napisanie prostej aplikacji,  która ma za zadanie realizować
+operacje CRUD 
+użytkownika (użytkownik powinien mieć co najmniej takie dane jak,
+imię , nazwisko, nr telefonu oraz wiele adresów e-mail
+przypisanych do każdego użytkownika.
+
+  dodatkowo aplikacja powinna mieć takie funkcje jak: 
+
+- wysyłki przykładowego „maila" o treści „Witamy użytkownika
+XXX (gdzie XXX jest nazwa użytkownika)" na wszystkie adresy danego
+użytkownika
+
+wymagania:
+- Aplikacja z użyciem framework-a Laravel 12
+
+Proszę napisać API, bez widoków realizujące zadanie z
+użyciem  JSON, REST
